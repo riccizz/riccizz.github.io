@@ -7,13 +7,14 @@ title: Yichi Zhang
 <div class="about-section">
     <div class="about-text">
         <p>
-            Hi! I am a third-year Ph.D. student in Electrical and Computer Engineering at the University of Illinois at Urbana-Champaign (UIUC), advised by <a href="https://zhizhenz.ece.illinois.edu/">Prof. Zhizhen (Jane) Zhao</a>. I also work closely with <a href="https://www.alexander-schwing.de/">Prof. Alexander Schwing</a>. Prior to that, I obtained dual bachelor's degrees — a B.Eng. from Zhejiang University and a B.S. from UIUC — both in Computer Engineering.
+            Hi! I am a third-year Ph.D. student in Electrical and Computer Engineering at the University of Illinois at Urbana-Champaign (UIUC), advised by <a href="https://zhizhenz.ece.illinois.edu/">Prof. Zhizhen (Jane) Zhao</a>. I also closely collaborate with <a href="https://www.alexander-schwing.de/">Prof. Alexander Schwing</a>. Prior to this, I obtained dual bachelor's degrees in Computer Engineering — a B.Eng. from Zhejiang University and a B.S. from UIUC.
         </p>
         <p>
-            My research focuses on <strong>generative AI for computer vision</strong>, with a particular interest in developing novel diffusion and flow-based models and applying them to imaging sciences and inverse problems. Recently, I have also started exploring <strong>block masked diffusion</strong> for text generation and structured reasoning tasks.
+            My research lies at the intersection of <strong>generative AI and computer vision</strong>, with a focus on developing novel diffusion and flow-based models and applying them to imaging sciences and inverse problems. Recently, I have been exploring <strong>discrete diffusion</strong> for text generation and structured reasoning.
         </p>
         <p>
-            I have served as a reviewer for NeurIPS 2025 and ICLR 2026.
+            I have served as a reviewer for NeurIPS, ICLR and ICML.<br>
+            I will be joining Apple as a Visiting Research Scientist for Summer 2026. 
         </p>
         <p>
             Email: <a href="javascript:void(0);">yichi5@illinois.edu</a>
