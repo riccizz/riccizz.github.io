@@ -10,11 +10,7 @@ title: Yichi Zhang
             Hi! I am a third-year Ph.D. student in Electrical and Computer Engineering at the University of Illinois at Urbana-Champaign (UIUC), advised by <a href="https://zhizhenz.ece.illinois.edu/">Prof. Zhizhen (Jane) Zhao</a>. I also closely collaborate with <a href="https://www.alexander-schwing.de/">Prof. Alexander Schwing</a>. Prior to this, I obtained dual bachelor's degrees in Computer Engineering — a B.Eng. from Zhejiang University and a B.S. from UIUC.
         </p>
         <p>
-            My research lies at the intersection of <strong>generative AI and computer vision</strong>, with a focus on developing novel diffusion and flow-based models and applying them to imaging sciences and inverse problems. Recently, I have been exploring <strong>discrete diffusion</strong> for text generation and structured reasoning.
-        </p>
-        <p>
-            I have served as a reviewer for NeurIPS, ICLR and ICML.<br>
-            I will be joining Apple as a Visiting Research Scientist for Summer 2026. 
+            My research lies at the intersection of <strong>generative AI and computer vision</strong>, with a focus on developing novel diffusion and flow-based models and applying them to imaging sciences and inverse problems. Recently, I have been exploring <strong>discrete diffusion</strong> for text generation, structured reasoning, and text-to-image generation.
         </p>
         <p>
             Email: <a href="javascript:void(0);">yichi5@illinois.edu</a>
@@ -38,6 +34,30 @@ title: Yichi Zhang
         <img src="/assets/icons/twitter.svg" alt="Twitter">
     </a>
 </div> -->
+
+---
+
+## News {#news}
+<div class="news-section">
+    <ul class="news-list">
+        <li>
+            <span class="news-date">May 2026</span>
+            <span>Passed my preliminary exam;</span>
+        </li>
+        <li>
+            <span class="news-date">Apr. 2026</span>
+            <span>Joined Apple as a Visiting Research Scientist;</span>
+        </li>
+        <li>
+            <span class="news-date">Jan. 2025</span>
+            <span><a href="https://riccizz.github.io/HRF/" target="_blank">HRF</a> was accepted to ICLR 2025;</span>
+        </li>
+        <li>
+            <span class="news-date">Jan. 2025</span>
+            <span><a href="https://riccizz.github.io/FIG/" target="_blank">FIG</a> was accepted to ICLR 2025;</span>
+        </li>
+    </ul>
+</div>
 
 ---
 
