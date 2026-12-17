@@ -1,13 +1,13 @@
 ---
-title: "Hierarchical Rectified Flow Matching with Mini-Batch Couplings"
+title: "Concentrating Velocities and Accelerations in Hierarchical Flow Matching"
 weight: 4
 authors: "<strong>Yichi Zhang</strong>, Yici Yan, Alex Schwing, Zhizhen Zhao"
-conference: "Under review. "
+conference: "The Fifteenth International Conference on Learning Representations (ICLR), 2025."
 image: "/assets/images/HRF_coupling.png"
 project: "https://riccizz.github.io/HRF_coupling/"
 paper: "https://arxiv.org/abs/2507.13350"
 code: "https://github.com/riccizz/HRF_coupling"
-abstract: "Flow matching has emerged as a compelling generative modeling approach that is widely used across domains. To generate data via a flow matching model, an ordinary differential equation (ODE) is numerically solved via forward integration of the modeled velocity field. To better capture the multi-modality that is inherent in typical velocity fields, hierarchical flow matching was recently introduced. It uses a hierarchy of ODEs that are numerically integrated when generating data. This hierarchy of ODEs captures the multi-modal velocity distribution just like vanilla flow matching is capable of modeling a multi-modal data distribution. While this hierarchy enables to model multi-modal velocity distributions, the complexity of the modeled distribution remains identical across levels of the hierarchy. In this paper, we study how to gradually adjust the complexity of the distributions across different levels of the hierarchy via mini-batch couplings. We show the benefits of mini-batch couplings in hierarchical rectified flow matching via compelling results on synthetic and imaging data. Code is available at https://riccizz.github.io/HRF_coupling"
+abstract: "Hierarchical rectified flow models the multimodal velocity distribution of a flow model by learning an acceleration field, replacing a single ODE with a nested pair. Nothing in this construction forces the distribution modeled at one level to be simpler than the one above. Specifically, at $t=0$, when source and target samples are paired independently, the velocity distribution there is exactly a shifted copy of the data distribution. We address this by applying mini-batch optimal transport couplings within each level, giving two methods at different operating points. Coupling data pairs concentrates the velocity distribution and straightens the outer trajectories. Coupling velocity pairs concentrates the acceleration distribution and straightens the inner trajectories. Neither alone suffices, because the sampling cost is the product of the steps taken at each level: data coupling alone leaves the inner solve expensive, while velocity coupling alone leaves the outer trajectories curved. Applying both makes every level cheap at once, which is what enables generation with small number of neural function evaluations. We prove that data and velocity couplings hierarchically simplify the velocity and acceleration distributions. We also demonstrate that the couplings improve generation quality and efficiency on synthetic data, MNIST, CIFAR-10, CelebA-HQ 256, and ImageNet 256."
 bibtex: |
   @misc{zhang2025hierarchicalrectifiedflowmatching,
       title={Hierarchical Rectified Flow Matching with Mini-Batch Couplings}, 
