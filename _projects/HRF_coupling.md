@@ -2,7 +2,7 @@
 title: "Concentrating Velocities and Accelerations in Hierarchical Flow Matching"
 weight: 4
 authors: "<strong>Yichi Zhang</strong>, Yici Yan, Alex Schwing, Zhizhen Zhao"
-conference: "The Fifteenth International Conference on Learning Representations (ICLR), 2025."
+conference: "The Fifteenth International Conference on Learning Representations (ICLR), 2027."
 image: "/assets/images/HRF_coupling.png"
 project: "https://riccizz.github.io/HRF_coupling/"
 paper: "https://arxiv.org/abs/2507.13350"

@@ -42,7 +42,7 @@ title: Yichi Zhang
     <ul class="news-list">
         <li>
             <span class="news-date">Dec. 2025</span>
-            <span><a href="https://riccizz.github.io/HRF_coupling/" target="_blank">HRF</a> was accepted to ICLR 2027;</span>
+            <span><a href="https://riccizz.github.io/HRF_coupling/" target="_blank">HRF coupling</a> was accepted to ICLR 2027;</span>
         </li>
         <li>
             <span class="news-date">May 2026</span>
